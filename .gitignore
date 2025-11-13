@@ -13,6 +13,9 @@
 # testing
 /coverage
 
+#settings
+/.vscode/
+
 # next.js
 /.next/
 /out/
